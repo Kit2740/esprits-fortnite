@@ -1,12 +1,14 @@
 {
-  "name": "Suivi Esprits Fortnite — Infinité S1",
-  "short_name": "Esprits Fortnite",
-  "description": "Suivi des Esprits (Sprites) Fortnite Infinité Saison 1 avec synchro Cloud PC/Mobile et mode hors ligne.",
+  "name": "Esprits Fortnite — v8",
+  "short_name": "Esprits FN",
+  "description": "Suivi de collection, carte interactive, échanges et thèmes personnalisés pour les Esprits Fortnite.",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#0b1020",
-  "theme_color": "#0b1020",
+  "orientation": "any",
+  "background_color": "#0b0f19",
+  "theme_color": "#0b0f19",
+  "lang": "fr",
   "icons": [
     {
       "src": "icon-192.png",
